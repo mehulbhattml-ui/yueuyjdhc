@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body {
+    background-color: black;
+    text-align:center;
+    }
+img {
+display:block;
+margin:auto;
+}
+</style>
+</head>
+<body>
+<section>
+<img class="mySlides" src="KOTLC biana.jpg" style="height:1500px; width:1500px;">
+<img class="mySlides" src="KOTLC keefe.jpg" style="height:1500px; width:1500px;">
+<img class="mySlides" src="KOTLC fitz.jpg" style="height:1500px; width:1500px;">
+<img class="mySlides" src="KOTLC liha.jpg" style="height:1500px; width:1500px;">
+<img class="mySlides" src="KOTLC sophie.jpg" style="height:1500px; width:1500px;">
+</section>
+
+<script>
+
+var myIndex =0;
+carousel();
+function carousel() {
+var i;
+var x = document.getElementsByClassName("mySlides");
+for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";  
+}
+
+myIndex++;
+if (myIndex > x.length) {myIndex = 1}
+x[myIndex-1].style.display = "block";
+setTimeout(carousel, 3000);
+}
+</script>
+
+</body>
+</html>
